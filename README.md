@@ -2,6 +2,11 @@
 
 A standalone **Recommendation System & Catalog Analytics** project built on the TMDB 5000 dataset (`4,800+` films), combining **TF-IDF metadata similarity** with **IMDB Bayesian Weighted Rating**, cold-start discovery, offline ranking evaluation, FastAPI serving, and an interactive Plotly/Streamlit UI.
 
+## Live Demo
+
+- **Interactive App (Streamlit):** https://hybrid-movie-recommendation-engine.streamlit.app/
+- **REST API & Swagger Docs (FastAPI):** https://hybrid-movie-recommendation-engine.onrender.com/docs
+
 ---
 
 ## Architecture
